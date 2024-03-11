@@ -4,7 +4,7 @@ Welcome to the TRS-omix Wiki! This space is dedicated to providing comprehensive
 
 ## Introduction
 
-TRS-omix is developed by Sebastian Sakowski, Marta Majchrzak, Jacek Waldmajer, and Pawel Parniewski. It aims to provide an efficient way to analyze trinucleotide sequences within FASTA files. This tool is an extension of previous work found at [TRS-omix software repository](https://github.com/TRS-omix/software).
+TRS-omix is developed by Sebastian Sakowski, Marta Majchrzak, Jacek Waldmajer, Pawel Parniewski, Rafal Bachorz and Hubert Salamaga. It aims to provide an efficient way to analyze sequences occuring between trinucleotide repeats. This tool is an extension of previous work found at [TRS-omix software repository](https://github.com/TRS-omix/software).
 
 ## Getting Started
 
