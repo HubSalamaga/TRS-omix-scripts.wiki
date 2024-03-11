@@ -39,7 +39,7 @@ We welcome contributions from the community! Whether you're fixing bugs, adding 
 
 ## License
 
-TRS-omix is released under the MIT License. See the [LICENSE](LICENSE) file for more details.
+TRS-omix is released under the GNU General Public License version 3 (GPL-3.0). See the [LICENSE](LICENSE) file for more details
 
 ## Acknowledgments
 
